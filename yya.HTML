@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Permohonan Maaf</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #ffb6c1, #ff69b4);
+      font-family: "Poppins", sans-serif;
+      overflow: hidden;
+    }
+
+    .card {
+      background: #fff0f5;
+      padding: 30px 40px;
+      border-radius: 25px;
+      text-align: center;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+      animation: fadeIn 2s ease-in-out;
+      max-width: 400px;
+    }
+
+    .card h1 {
+      color: #ff1493;
+      font-size: 2.5em;
+      margin-bottom: 15px;
+      animation: heartbeat 1.5s infinite;
+    }
+
+    .card p {
+      font-size: 1.1em;
+      color: #333;
+      margin-bottom: 20px;
+      line-height: 1.6;
+      animation: fadeText 3s ease-in-out;
+    }
+
+    .heart {
+      font-size: 40px;
+      color: #ff1493;
+      animation: heartbeat 1.5s infinite;
+    }
+
+    /* Animasi */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes heartbeat {
+      0% { transform: scale(1); }
+      30% { transform: scale(1.3); }
+      50% { transform: scale(1); }
+      70% { transform: scale(1.3); }
+      100% { transform: scale(1); }
+    }
+
+    @keyframes fadeText {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    /* Love animasi background */
+    .love {
+      position: absolute;
+      bottom: -50px;
+      font-size: 25px;
+      color: #ff69b4;
+      animation: float 6s linear infinite;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0) scale(1); opacity: 1; }
+      100% { transform: translateY(-100vh) scale(1.5); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>bebee maapin peyiss:(</h1>
+    <p>
+      bebe yya tau yya salah karna tdi yya ga nanyain 
+      bebee,maapin yya bebe, tida peka sama kamu, karna
+      pikiran aku cuma bebee tdi ehehhe, sekarang juga kok
+      sampe seterusnya pasti mikirn bebee MAAPIN YYA YA BEBEE 
+      JANJI GA AKAN NGULANGIN LAGI. oh iya bebe makasi ya uda hadir
+      di kehidupan aku, hidup aku jadi lebih berwarna semenjak ada KAMUUU!!!
+      SEKALI LAGII MAAFF YAA PACAL AKU YANGG IMUTT DAN CANTIKK
+    </p>
+    <div class="heart">💖</div>
+  </div>
+
+  <script>
+    // Animasi love yang terbang
+    setInterval(() => {
+      const heart = document.createElement("div");
+      heart.classList.add("love");
+      heart.innerHTML = "💖";
+      heart.style.left = Math.random() * window.innerWidth + "px";
+      document.body.appendChild(heart);
+
+      setTimeout(() => {
+        heart.remove();
+      }, 6000);
+    }, 500);
+  </script>
+</body>
+</html>
